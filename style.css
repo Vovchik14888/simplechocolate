@@ -1,0 +1,313 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #FAFAFA;
+}
+
+.header_container {
+  width: 100%;
+  max-width: 1136px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+}
+.header_container_nav {
+  width: 100%;
+  max-width: 532px;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 5px;
+}
+.header_container_nav--link {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: -2%;
+  vertical-align: middle;
+  color: #111111;
+  text-decoration: none;
+}
+.header_container_box {
+  width: 100%;
+  max-width: 66px;
+  display: flex;
+  justify-content: space-between;
+}
+.header .headerfirst {
+  width: 100%;
+  max-width: 1136px;
+  margin: 0 auto;
+  background-image: url(img/chocolate-covered-cocoa-powder\ 1.png);
+  background-repeat: no-repeat;
+  border-radius: 30px;
+  margin-top: 32px;
+}
+.header .headerfirst_container {
+  width: 100%;
+  max-width: 1056px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+.header .headerfirst_container_box1 {
+  width: 100%;
+  max-width: 484px;
+  padding-top: 381px;
+}
+.header .headerfirst_container_box1--text {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: -3%;
+  color: #FFFFFF;
+  width: 410px;
+}
+.header .headerfirst_container_box1_box {
+  width: 100%;
+  max-width: 341px;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 32px;
+  padding-bottom: 40px;
+}
+.header .headerfirst_container_box1_box--btn1 {
+  width: 100%;
+  max-width: 144px;
+  height: 45px;
+  border-radius: 100px;
+  background-color: #FD9222;
+  border: none;
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+  cursor: pointer;
+}
+.header .headerfirst_container_box1_box--btn2 {
+  width: 100%;
+  max-width: 183px;
+  height: 45px;
+  border-radius: 100px;
+  background: transparent;
+  border: 1px solid #FFFFFF;
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+  cursor: pointer;
+}
+.header .headerfirst_container_right {
+  width: 100%;
+  max-width: 130px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 480px;
+}
+.header .headerfirst_container_right--text {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -3%;
+  color: #FFFFFF;
+}
+.header .headerfirst_container_right--img {
+  width: 38px;
+  height: 38px;
+}
+
+.main .advantages {
+  width: 100%;
+  background-color: #1E1823;
+  margin-top: 72px;
+}
+.main .advantages_container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.main .advantages_container_box {
+  width: 100%;
+  max-width: 308px;
+}
+.main .advantages_container_box--title {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  padding-top: 22px;
+  padding-bottom: 18px;
+}
+.main .advantages_container_box--text {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: -2%;
+  color: rgba(255, 255, 255, 0.6980392157);
+}
+.main .advantages_container--line {
+  width: 0px;
+  height: 124px;
+  border: 1px solid rgba(255, 255, 255, 0.5019607843);
+  margin-top: 60px;
+}
+.main .ingredients {
+  width: 100%;
+  max-width: 1136px;
+  margin: 0 auto;
+  margin-top: 128px;
+}
+.main .ingredients_box {
+  width: 100%;
+  max-width: 486px;
+  margin: 0 auto;
+}
+.main .ingredients_box--title {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: -3%;
+  text-align: center;
+  text-transform: uppercase;
+  color: #111111;
+  width: 411px;
+}
+.main .ingredients_box--title--span {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: -3%;
+  text-align: center;
+  text-transform: uppercase;
+  color: #FD9222;
+}
+.main .ingredients_box--text {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -2%;
+  text-align: center;
+  color: #111111;
+  margin-left: -70px;
+  padding-top: 28px;
+}
+.main .ingredients .ingredients_container {
+  width: 100%;
+  max-width: 1136px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+  margin-bottom: 128px;
+}
+.main .ingredients .ingredients_container_chocolate {
+  width: 100%;
+  max-width: 270px;
+  height: 270px;
+  background-color: #FD9222;
+  border-radius: 15px;
+  border: none;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+}
+.main .ingredients .ingredients_container_chocolate--text {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -2%;
+  text-transform: uppercase;
+  color: #FFFFFF;
+}
+.main .ingredients .ingredients_container_milk {
+  width: 100%;
+  max-width: 270px;
+  height: 270px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  border: 2px solid #FD9222;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+}
+.main .ingredients .ingredients_container_milk--text {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -2%;
+  text-transform: uppercase;
+  color: #111111;
+}
+.main .ingredients .ingredients_container .ingredients_container_nuts {
+  width: 100%;
+  max-width: 270px;
+  height: 270px;
+  background-color: #1E1823;
+  border-radius: 15px;
+  border: none;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+}
+.main .ingredients .ingredients_container .ingredients_container_nuts--text {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -2%;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  padding-bottom: 10px;
+}
+.main .ingredients .ingredients_container .ingredients_container_sweet {
+  width: 100%;
+  max-width: 270px;
+  height: 270px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  border: 2px solid #FD9222;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+}
+.main .ingredients .ingredients_container .ingredients_container_sweet--text {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -2%;
+  text-transform: uppercase;
+  color: #111111;
+}/*# sourceMappingURL=style.css.map */
